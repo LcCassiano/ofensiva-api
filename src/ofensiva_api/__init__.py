@@ -1,6 +1,9 @@
 def main() -> None:
     nome = "Lucas"
-    diasOfensiva = 12
+    diasOfensiva = 6
+    print(f"{nome} está com uma ofensiva de {diasOfensiva} dias.")
+
     if diasOfensiva >= 7:
-        print(f"{nome} está com uma ofensiva de {diasOfensiva} dias.")
+        print("Ofensiva em chamas")
+    else: print("Bora manter")
 
